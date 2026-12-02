@@ -16,4 +16,4 @@
 
 ## Example
 
-`python 3/top_youtube_music_songs.py --file_path "MyActivity" --amount 200 --export_format txt --figure`
+`python top_youtube_music_songs.py --file_path "MyActivity" --amount 200 --export_format txt --figure`
